@@ -1,2 +1,14 @@
-|Rev.      | Opis promjene/dodatka      | Autori       | Datum     |
-|----------|----------------------------|--------------|-----------|
+| Rev.  | Opis promjene/dodatka                 | Autori                                    | Datum        |
+|-------|---------------------------------------|-------------------------------------------|--------------|
+| 0.1   | Napravljen predložak                 | Petar Božović                             | 28.10.2024.  |
+| 0.2   | Izrada obrazaca uporabe              | Marin Grković, Barbara Bobeta             | 30.10.2024.  |
+| 0.3   | Izrada dijagrama obrazaca uporabe    | Josip Hajpek, Petar Božović               | 30.10.2024.  |
+| 0.4   | Izrada sekvencijskih dijagrama       | Andrej Lukas, Katarina Prlenda, Križan Tandara | 30.10.2024.  |
+| 0.5   | Izrađena specifikacija zahtjeva sustava | Petar Božović                          | 2.11.2024.   |
+| 0.6   | Ažurirana analiza zahtjeva sustava   | Petar Božović                             | 6.11.2024.   |
+| 0.7   | Dovršen opis projektnog zadatka      | Petar Božović                             | 7.11.2024.   |
+| 0.8   | Dovršena arhitektura i dizajn sustava | Petar Božović                          | 12.11.2024.  |
+| 0.9.1 | Napravljen dijagram baze podataka    | Marin Grković                             | 13.11.2024.  |
+| 0.9.3 | Ažurirana arhitektura i dizajn sustava | Petar Božović                          | 13.11.2024.  |
+| 0.9.2 | Napravljeni dijagrami razreda        | Petar Božović                             | 14.11.2024.  |
+| 1.0     | Verzija za prvi ciklus               | Petar Božović                             | 15.11.2024.  |
