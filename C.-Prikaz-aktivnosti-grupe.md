@@ -49,6 +49,13 @@
 * Teme sastanka:
    * dogovor za daljnji rad
 
+8. sastanak
+* Datum: 10. siječnja 2025.
+* Prisustvovali: K. Prlenda, B. Bobeta, A. Lukas, J. Hajpek, P. Božović
+* Teme sastanka:
+   * uvid u napredak projekta
+   * rješavanje nejasnoća
+
 # Plan rada
 # Tablica aktivnosti
 # Dijagram pregleda promjena
