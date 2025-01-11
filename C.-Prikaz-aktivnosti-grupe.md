@@ -58,8 +58,8 @@
 
 # Plan rada
 # Tablica aktivnosti
-|                 | Marin | Križan | Katarina | Barbara | Andrej | Josip | Petar |
-|-----------------|-------|--------|----------|---------|--------|-------|-------|
+|                                    | Marin | Križan | Katarina | Barbara | Andrej | Josip | Petar |
+|------------------------------------|-------|--------|----------|---------|--------|-------|-------|
 | Upravljanje projektom              |       |        |          |         |        |       |       |
 | Opis projektnog zadatka            |       |        |          |         |        |       |       |
 | Funkcionalni zahtjevi              |       |        |          |         |        |       |       |
@@ -80,12 +80,12 @@
 | Dnevnik sastajanja                 |       |        |          |         |        |       |       |
 | Zaključak i budući rad             |       |        |          |         |        |       |       |
 | Popis literature                   |       |        |          |         |        |       |       |
-| Dodatne stavke kako ste podijelili |       |        |          |         |        |       |       |
-| izrada aplikacije                  |       |        |          |         |        |       |       |
-| npr. izrada početne stranice       |       |        |          |         |        |       |       |
-| izrada baze podataka               |       |        |          |         |        |       |       |
-| spajanje s bazom podataka          |       |        |          |         |        |       |       |
-| izrada prezentacije                |       |        |          |         |        |       |       |
+|                                    |       |        |          |         |        |       |       |
+| Izrada aplikacije                  |       |        |          |         |        |       |       |
+| Izrada početne stranice            |       |        |          |         |        |       |       |
+| Izrada baze podataka               |       |        |          |         |        |       |       |
+| Spajanje s bazom podataka          |       |        |          |         |        |       |       |
+| Izrada prezentacije                |       |        |          |         |        |       |       |
 
 
 # Dijagram pregleda promjena
