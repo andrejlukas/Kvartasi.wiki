@@ -16,3 +16,5 @@
 | 1.1.2 | Dodan dijagram aktivnosti               | Petar Božović                                  | 11.1.2025.   |
 | 1.1.3 | Dodan dijagram komponenata              | Petar Božović                                  | 11.1.2025.   |
 | 1.1.4 | Dodan dijagram razmještaja              | Petar Božović                                  | 11.1.2025.   |
+| 1.2   | Napisane tehnologije za implementaciju  | Petar Božović                                  | 13.1.2025.   |
+| 1.3   | Napisan zaključak i budući rad          | Petar Božović                                  | 13.1.2025.   |
