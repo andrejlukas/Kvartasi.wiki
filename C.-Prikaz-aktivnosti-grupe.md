@@ -102,3 +102,10 @@
 
 # Dijagram pregleda promjena
 # Ključni izazovi i rješenja
+1. Rad u timu
+* podjela zadataka bez preklapanja i dupliciranja rada te praćenje napretka
+* Rješenje: stalna komunikacija, pisanje komentara u kodu, javljanje izmjena u kodu
+
+2. Kašnjenje u razvoju
+* neiskustvo u radu s novim tehnologijama
+* Rješenje: puno uloženog vremena u učenje novih alata
