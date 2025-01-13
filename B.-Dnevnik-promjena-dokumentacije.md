@@ -12,9 +12,9 @@
 | 0.9.3 | Ažurirana arhitektura i dizajn sustava  | Petar Božović                                  | 13.11.2024.  |
 | 0.9.2 | Napravljeni dijagrami razreda           | Petar Božović                                  | 14.11.2024.  |
 | 1.0   | Verzija za prvi ciklus                  | Petar Božović                                  | 15.11.2024.  |
-| 1.1.1 | Dodan dijagram stanja                   | Petar Božović                                  | 7.1.2025.    |
-| 1.1.2 | Dodan dijagram aktivnosti               | Petar Božović                                  | 11.1.2025.   |
-| 1.1.3 | Dodan dijagram komponenata              | Petar Božović                                  | 11.1.2025.   |
-| 1.1.4 | Dodan dijagram razmještaja              | Petar Božović                                  | 11.1.2025.   |
-| 1.2   | Napisane tehnologije za implementaciju  | Petar Božović                                  | 13.1.2025.   |
-| 1.3   | Napisan zaključak i budući rad          | Petar Božović                                  | 13.1.2025.   |
+| 1.1   | Dodan dijagram stanja                   | Petar Božović                                  | 7.1.2025.    |
+| 1.2.  | Dodan dijagram aktivnosti               | Petar Božović                                  | 11.1.2025.   |
+| 1.3   | Dodan dijagram komponenata              | Petar Božović                                  | 11.1.2025.   |
+| 1.4   | Dodan dijagram razmještaja              | Petar Božović                                  | 11.1.2025.   |
+| 1.5   | Napisane tehnologije za implementaciju  | Petar Božović                                  | 13.1.2025.   |
+| 1.6   | Napisan zaključak i budući rad          | Petar Božović                                  | 13.1.2025.   |
