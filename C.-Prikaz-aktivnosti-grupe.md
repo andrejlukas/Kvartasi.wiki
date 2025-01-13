@@ -57,6 +57,18 @@
    * rješavanje nejasnoća
 
 # Plan rada
+
+| Aktivnost             | Zaduženi                  |
+|-----------------------|---------------------------|
+| Baza podataka         | Marin, Križan             |             
+| Dizajn sustava        | Barbara, Katarina         |
+| Razvoj frontenda      | Barbara, Andrej, Katarina |
+| Razvoj backenda       | Marin, Križan, Josip      |
+| Testiranje aplikacije | Petar                     |
+| Deploy                | Josip                     |
+| Dokumentacija         | Petar                     |
+
+
 # Tablica aktivnosti
 |                                    | Marin | Križan | Katarina | Barbara | Andrej | Josip | Petar |
 |------------------------------------|-------|--------|----------|---------|--------|-------|-------|
