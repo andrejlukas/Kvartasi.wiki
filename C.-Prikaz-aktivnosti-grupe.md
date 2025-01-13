@@ -65,7 +65,7 @@
 | Razvoj frontenda      | Barbara, Andrej, Katarina |
 | Razvoj backenda       | Marin, Križan, Josip      |
 | Testiranje aplikacije | Petar                     |
-| Deploy                | Josip                     |
+| Puštanje u pogon      | Josip                     |
 | Dokumentacija         | Petar                     |
 
 
