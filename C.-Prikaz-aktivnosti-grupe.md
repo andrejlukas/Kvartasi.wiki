@@ -30,7 +30,7 @@
 
 5. sastanak
 * Datum: 15. studenoga 2024.  
-* Prisustvovali: M.Grković, K. Tandara, K. Prlenda, B. Bobeta, A. Lukas, J. Hajpek, P. Božović 
+* Prisustvovali: M. Grković, K. Tandara, K. Prlenda, B. Bobeta, A. Lukas, J. Hajpek, P. Božović 
 * Teme sastanka:
    * prezentacija gotovih funkcionalnosti
    * prezentacija dokumentacije
