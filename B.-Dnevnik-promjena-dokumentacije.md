@@ -8,9 +8,9 @@
 | 0.6   | Ažurirana analiza zahtjeva              | Petar Božović                                  | 6. 11. 2024.   |
 | 0.7   | Dovršen opis projektnog zadatka         | Petar Božović                                  | 7. 11. 2024.   |
 | 0.8   | Dovršena arhitektura i dizajn sustava   | Petar Božović                                  | 12. 11. 2024.  |
-| 0.9.1 | Napravljen dijagram baze podataka       | Petar Božović                                  | 13. 11. 2024.  |
+| 0.9.1 | Dodan dijagram baze podataka            | Petar Božović                                  | 13. 11. 2024.  |
 | 0.9.3 | Ažurirana arhitektura i dizajn sustava  | Petar Božović                                  | 13. 11. 2024.  |
-| 0.9.2 | Napravljeni dijagrami razreda           | Petar Božović                                  | 14. 11. 2024.  |
+| 0.9.2 | Dodani dijagrami razreda                | Petar Božović                                  | 14. 11. 2024.  |
 | 1.0   | Verzija za prvi ciklus                  | Petar Božović                                  | 15. 11. 2024.  |
 | 1.1   | Dodan dijagram stanja                   | Petar Božović                                  | 7. 1. 2025.    |
 | 1.2.  | Dodan dijagram aktivnosti               | Petar Božović                                  | 11. 1. 2025.   |
