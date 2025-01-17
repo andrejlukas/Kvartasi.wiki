@@ -100,6 +100,7 @@
 |                                    |       |        |          |         |        |       |       |
 | Izrada aplikacije                  |       |        |          |         |        |       |       |
 | Izrada početne stranice            |       |        |          |         |        |       |       |
+| Testiranje aplikacije              |       |        |          |         |        |       |       |
 | Izrada baze podataka               |       |        |          |         |        |       |       |
 | Spajanje s bazom podataka          |       |        |          |         |        |       |       |
 | Izrada prezentacije                |       |        |          |         |        |       |       |
