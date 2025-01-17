@@ -55,6 +55,11 @@
 * Teme sastanka:
    * uvid u napredak projekta
    * rješavanje nejasnoća
+9. sastanak
+* Datum: 17. siječnja 2025.
+* Prisustvovali: M.Grković, K. Tandara, K. Prlenda, B. Bobeta, A. Lukas, J. Hajpek, P. Božović
+* Teme sastanka:
+   * prezentacija alfa verzije aplikacije
 
 # Plan rada
 
