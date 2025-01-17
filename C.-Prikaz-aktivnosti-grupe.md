@@ -69,7 +69,7 @@
 | Dizajn sustava        | Barbara, Katarina         |
 | Razvoj frontenda      | Barbara, Andrej, Katarina |
 | Razvoj backenda       | Marin, Križan, Josip      |
-| Testiranje aplikacije |                           |
+| Testiranje aplikacije | Križan, Petar             |
 | Puštanje u pogon      | Josip                     |
 | Dokumentacija         | Petar                     |
 
