@@ -61,6 +61,9 @@
 * Teme sastanka:
    * prezentacija alfa verzije aplikacije
 
+10. sastanak
+* Datum: 24. siječnja 2025.
+
 # Plan rada
 
 | Aktivnost             | Zaduženi                  |
