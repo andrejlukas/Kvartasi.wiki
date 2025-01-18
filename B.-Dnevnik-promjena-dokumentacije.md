@@ -18,3 +18,4 @@
 | 1.4   | Dodan dijagram razmještaja              | Petar Božović                                  | 11. 1. 2025.   |
 | 1.5   | Napisane tehnologije za implementaciju  | Petar Božović                                  | 13. 1. 2025.   |
 | 1.6   | Napisan zaključak                       | Petar Božović                                  | 13. 1. 2025.   |
+| 1.7   | Dodano ispitivanje komponenata          | Petar Božović                                  | 18. 1. 2025.   |
