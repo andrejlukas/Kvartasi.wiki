@@ -80,15 +80,15 @@
 # Tablica aktivnosti
 |                                    | Marin | Križan | Katarina | Barbara | Andrej | Josip | Petar |
 |------------------------------------|-------|--------|----------|---------|--------|-------|-------|
-| Upravljanje projektom              |       |        |          |         |        |       |       |
+| Upravljanje projektom              |   10  |        |          |         |        |       |       |
 | Opis projektnog zadatka            |       |        |          |         |        |       |       |
-| Funkcionalni zahtjevi              |       |        |          |         |        |       |       |
-| Opis pojedinih obrazaca            |       |        |          |         |        |       |       |
+| Funkcionalni zahtjevi              |   2   |        |          |         |        |       |       |
+| Opis pojedinih obrazaca            |   1   |        |          |         |        |       |       |
 | Dijagram obrazaca                  |       |        |          |         |        |       |       |
-| Sekvencijski dijagrami             |       |        |          |         |        |       |       |
-| Opis ostalih zahtjeva              |       |        |          |         |        |       |       |
-| Arhitektura i dizajn sustava       |       |        |          |         |        |       |       |
-| Baza podataka                      |       |        |          |         |        |       |       |
+| Sekvencijski dijagrami             |   3   |        |          |         |        |       |       |
+| Opis ostalih zahtjeva              |   1   |        |          |         |        |       |       |
+| Arhitektura i dizajn sustava       |   5   |        |          |         |        |       |       |
+| Baza podataka                      |   7   |    4   |          |         |        |       |       |
 | Dijagram razreda                   |       |        |          |         |        |       |       |
 | Dijagram stanja                    |       |        |          |         |        |       |       |
 | Dijagram aktivnosti                |       |        |          |         |        |       |       |
@@ -101,11 +101,11 @@
 | Zaključak i budući rad             |       |        |          |         |        |       |       |
 | Popis literature                   |       |        |          |         |        |       |       |
 |                                    |       |        |          |         |        |       |       |
-| Izrada aplikacije                  |       |        |          |         |        |       |       |
+| Izrada aplikacije                  |   80  |    15  |          |         |        |       |       |
 | Izrada početne stranice            |       |        |          |         |        |       |       |
-| Testiranje aplikacije              |       |        |          |         |        |       |       |
-| Izrada baze podataka               |       |        |          |         |        |       |       |
-| Spajanje s bazom podataka          |       |        |          |         |        |       |       |
+| Testiranje aplikacije              |       |    10  |          |         |        |       |       |
+| Izrada baze podataka               |   5   |        |          |         |        |       |       |
+| Spajanje s bazom podataka          |   3   |    2   |          |         |        |       |       |
 | Izrada prezentacije                |       |        |          |         |        |       |       |
 
 
