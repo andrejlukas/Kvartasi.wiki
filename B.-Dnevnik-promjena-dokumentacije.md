@@ -19,3 +19,5 @@
 | 1.5   | Napisane tehnologije za implementaciju  | Petar Božović                                  | 13. 1. 2025.   |
 | 1.6   | Napisan zaključak                       | Petar Božović                                  | 13. 1. 2025.   |
 | 1.7   | Dodano ispitivanje komponenata          | Petar Božović                                  | 18. 1. 2025.   |
+| 1.8   | Dodano ispitivanje sustava              | Petar Božović                                  | 22. 1. 2025.   |
+
