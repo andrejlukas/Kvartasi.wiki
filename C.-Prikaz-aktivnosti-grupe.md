@@ -63,6 +63,10 @@
 
 10. sastanak
 * Datum: 24. siječnja 2025.
+* Prisustvovali: M.Grković, K. Tandara, K. Prlenda, B. Bobeta, A. Lukas, J. Hajpek, P. Božović
+* Teme sastanka:
+   * rješavanje posljednjih nejasnoća
+   * dogovor za usmeno ispitivanje
 
 # Plan rada
 
