@@ -87,7 +87,7 @@
 | Upravljanje projektom              |   10  |        |          |         |        |       |       |
 | Opis projektnog zadatka            |       |        |          |         |        |       |   5   |
 | Funkcionalni zahtjevi              |   2   |        |          |    2    |        |       |   6   |
-| Opis pojedinih obrazaca            |   1   |        |          |         |        |       |   3   |
+| Opis pojedinih obrazaca            |   1   |        |          |    1    |        |       |   3   |
 | Dijagram obrazaca                  |       |        |          |         |        |   2   |   4   |
 | Sekvencijski dijagrami             |   3   |        |      2   |         |    2   |       |       |
 | Opis ostalih zahtjeva              |   1   |        |          |         |        |       |   1   |
@@ -105,12 +105,12 @@
 | Zaključak i budući rad             |       |        |          |         |        |       |   2   |
 | Popis literature                   |       |        |          |         |        |       |   1   |
 |                                    |       |        |          |         |        |       |       |
-| Izrada aplikacije                  |   80  |    15  |    90    |         |   80   |  200  |       |
-| Izrada početne stranice            |       |        |     5    |         |   7    |       |       |
+| Izrada aplikacije                  |   80  |    15  |    90    |   90    |   80   |  200  |       |
+| Izrada početne stranice            |       |        |     5    |    5    |   7    |       |       |
 | Testiranje aplikacije              |       |    10  |          |         |        |       |   10  |
-| Izrada baze podataka               |   5   |        |          |         |        |   1   |       |
+| Izrada baze podataka               |   5   |        |          |    1    |        |   1   |       |
 | Spajanje s bazom podataka          |   3   |    3   |          |         |        |   1   |       |
-| Izrada prezentacije                |       |        |          |         |        |       |   2   |
+| Izrada prezentacije                |       |        |          |    2    |        |       |   2   |
 | Puštanje aplikacije u pogon        |       |        |          |         |        |   12  |       |
 
 
