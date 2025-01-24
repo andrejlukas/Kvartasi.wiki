@@ -115,6 +115,7 @@
 
 
 # Dijagram pregleda promjena
+![](https://github.com/andrejlukas/Kvartasi/blob/devdoc/Dokumentacija/Slike/Dijagram%20commitova.png)
 # Ključni izazovi i rješenja
 1. Rad u timu
 * podjela zadataka bez preklapanja i dupliciranja rada te praćenje napretka
