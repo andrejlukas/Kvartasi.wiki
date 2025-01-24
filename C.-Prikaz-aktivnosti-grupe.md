@@ -123,3 +123,7 @@
 2. Kašnjenje u razvoju
 * neiskustvo u radu s novim tehnologijama
 * Rješenje: puno uloženog vremena u učenje novih alata
+
+3. Puštanje u pogon
+* postavljanje aplikacije na platformu Render
+* Rješenje: detaljna konfiguracija i korištenje .env datoteka
