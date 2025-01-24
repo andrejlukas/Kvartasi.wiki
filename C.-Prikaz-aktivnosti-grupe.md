@@ -88,11 +88,11 @@
 | Opis projektnog zadatka            |       |        |          |         |        |       |   5   |
 | Funkcionalni zahtjevi              |   2   |        |          |         |        |       |   6   |
 | Opis pojedinih obrazaca            |   1   |        |          |         |        |       |   3   |
-| Dijagram obrazaca                  |       |        |          |         |        |       |   4   |
+| Dijagram obrazaca                  |       |        |          |         |        |   2   |   4   |
 | Sekvencijski dijagrami             |   3   |        |          |         |        |       |       |
 | Opis ostalih zahtjeva              |   1   |        |          |         |        |       |   1   |
 | Arhitektura i dizajn sustava       |   5   |        |          |         |        |       |   10  |
-| Baza podataka                      |   7   |    4   |          |         |        |       |       |
+| Baza podataka                      |   7   |    4   |          |         |        |   2   |       |
 | Dijagram baze podataka             |   7   |    4   |          |         |        |       |   5   |
 | Dijagram razreda                   |       |        |          |         |        |       |   13  |
 | Dijagram stanja                    |       |        |          |         |        |       |   8   |
@@ -100,17 +100,18 @@
 | Dijagram komponenti                |       |        |          |         |        |       |   8   |
 | Korištene tehnologije i alati      |       |        |          |         |        |       |   2   |
 | Dijagram razmještaja               |       |        |          |         |        |       |   2   |
-| Upute za puštanje u pogon          |       |        |          |         |        |       |       |
+| Upute za puštanje u pogon          |       |        |          |         |        |   3   |       |
 | Dnevnik sastajanja                 |       |        |          |         |        |       |   2   |
 | Zaključak i budući rad             |       |        |          |         |        |       |   2   |
 | Popis literature                   |       |        |          |         |        |       |   1   |
 |                                    |       |        |          |         |        |       |       |
-| Izrada aplikacije                  |   80  |    15  |          |         |        |       |       |
+| Izrada aplikacije                  |   80  |    15  |          |         |        |  200  |       |
 | Izrada početne stranice            |       |        |          |         |        |       |       |
 | Testiranje aplikacije              |       |    10  |          |         |        |       |   10  |
-| Izrada baze podataka               |   5   |        |          |         |        |       |       |
-| Spajanje s bazom podataka          |   3   |    3   |          |         |        |       |       |
+| Izrada baze podataka               |   5   |        |          |         |        |   1   |       |
+| Spajanje s bazom podataka          |   3   |    3   |          |         |        |   1   |       |
 | Izrada prezentacije                |       |        |          |         |        |       |   2   |
+| Puštanje aplikacije u pogon        |       |        |          |         |        |   12  |       |
 
 
 # Dijagram pregleda promjena
