@@ -20,4 +20,6 @@
 | 1.6   | Napisan zaključak                       | Petar Božović                                  | 13. 1. 2025.   |
 | 1.7   | Dodano ispitivanje komponenata          | Petar Božović                                  | 18. 1. 2025.   |
 | 1.8   | Dodano ispitivanje sustava              | Petar Božović                                  | 22. 1. 2025.   |
+| 1.9   | Dodane upute za puštanje u pogon        | Petar Božović                                  | 24. 1. 2025.   |
+| 2.0   | Završna verzija                         | Petar Božović                                  | 24. 1. 2025.   |
 
