@@ -89,7 +89,7 @@
 | Funkcionalni zahtjevi              |   2   |        |          |         |        |       |   6   |
 | Opis pojedinih obrazaca            |   1   |        |          |         |        |       |   3   |
 | Dijagram obrazaca                  |       |        |          |         |        |   2   |   4   |
-| Sekvencijski dijagrami             |   3   |        |          |         |        |       |       |
+| Sekvencijski dijagrami             |   3   |        |      2   |         |        |       |       |
 | Opis ostalih zahtjeva              |   1   |        |          |         |        |       |   1   |
 | Arhitektura i dizajn sustava       |   5   |        |          |         |        |       |   10  |
 | Baza podataka                      |   7   |    4   |          |         |        |   2   |       |
@@ -105,8 +105,8 @@
 | Zaključak i budući rad             |       |        |          |         |        |       |   2   |
 | Popis literature                   |       |        |          |         |        |       |   1   |
 |                                    |       |        |          |         |        |       |       |
-| Izrada aplikacije                  |   80  |    15  |          |         |        |  200  |       |
-| Izrada početne stranice            |       |        |          |         |        |       |       |
+| Izrada aplikacije                  |   80  |    15  |    90    |         |        |  200  |       |
+| Izrada početne stranice            |       |        |     5    |         |        |       |       |
 | Testiranje aplikacije              |       |    10  |          |         |        |       |   10  |
 | Izrada baze podataka               |   5   |        |          |         |        |   1   |       |
 | Spajanje s bazom podataka          |   3   |    3   |          |         |        |   1   |       |
