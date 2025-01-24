@@ -86,7 +86,7 @@
 |------------------------------------|-------|--------|----------|---------|--------|-------|-------|
 | Upravljanje projektom              |   10  |        |          |         |        |       |       |
 | Opis projektnog zadatka            |       |        |          |         |        |       |   5   |
-| Funkcionalni zahtjevi              |   2   |        |          |         |        |       |   6   |
+| Funkcionalni zahtjevi              |   2   |        |          |    2    |        |       |   6   |
 | Opis pojedinih obrazaca            |   1   |        |          |         |        |       |   3   |
 | Dijagram obrazaca                  |       |        |          |         |        |   2   |   4   |
 | Sekvencijski dijagrami             |   3   |        |      2   |         |    2   |       |       |
